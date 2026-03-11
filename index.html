@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DigiVetCare - Smart Cattle Health & Nutrition Platform</title>
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="DigiVetCare helps farmers improve cattle health, milk productivity, and farm profitability using veterinary expertise, nutrition science and digital technology.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-leaf text-green"></i> DigiVet<span>Care</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#about">Solutions</a></li>
+                <li><a href="#nutrition">Nutrition</a></li>
+                <li><a href="#programs">Programs</a></li>
+                <li><a href="#tech">Technology</a></li>
+                <li><a href="#contact" class="btn btn-outline">Contact Us</a></li>
+            </ul>
+            <div class="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+        </div>
+        <div class="container hero-container">
+            <div class="hero-content animate-on-scroll slide-up">
+                <span class="badge">AgriTech Innovation</span>
+                <h1>Smart Cattle Health & <span class="text-gradient">Nutrition Platform</span></h1>
+                <p>Helping farmers improve cattle health, milk productivity and farm profitability using veterinary expertise, nutrition science and digital technology.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Get Vet Support</a>
+                    <a href="#solutions" class="btn btn-secondary">Explore Solutions</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <h3 class="counter" data-target="15000">0</h3><span>+</span>
+                        <p>Healthy Cattle</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3 class="counter" data-target="5000">0</h3><span>+</span>
+                        <p>Happy Farmers</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3 class="counter" data-target="25">0</h3><span>%</span>
+                        <p>More Milk Yield</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image animate-on-scroll slide-left">
+                <!-- Using a placeholder pattern that feels modern since we can't upload images, but styled beautifully -->
+                <div class="glass-image-wrapper">
+                    <div class="floating-card card-1">
+                        <i class="fa-solid fa-stethoscope"></i>
+                        <div>
+                            <h4>Vet Connected</h4>
+                            <p>Dr. Sharma is online</p>
+                        </div>
+                    </div>
+                    <div class="floating-card card-2">
+                        <i class="fa-solid fa-chart-line"></i>
+                        <div>
+                            <h4>Yield Up</h4>
+                            <p>+12% this week</p>
+                        </div>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1596733430284-f74343204251?auto=format&fit=crop&w=800&q=80" alt="Healthy cattle in modern farm" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. WHAT WE SOLVE -->
+    <section class="section problems" id="about">
+        <div class="container">
+            <div class="section-header center animate-on-scroll slide-up">
+                <h2>The Challenges <span class="text-green">Farmers Face</span></h2>
+                <p>Modern dairy farming is difficult without the right support and scientific intervention.</p>
+            </div>
+            <div class="problems-grid">
+                <div class="problem-card animate-on-scroll fade-in" style="--delay: 0.1s">
+                    <div class="icon-box warning">
+                        <i class="fa-solid fa-virus"></i>
+                    </div>
+                    <h3>Poor Cattle Health</h3>
+                </div>
+                <div class="problem-card animate-on-scroll fade-in" style="--delay: 0.2s">
+                    <div class="icon-box warning">
+                        <i class="fa-solid fa-arrow-trend-down"></i>
+                    </div>
+                    <h3>Low Milk Productivity</h3>
+                </div>
+                <div class="problem-card animate-on-scroll fade-in" style="--delay: 0.3s">
+                    <div class="icon-box warning">
+                        <i class="fa-solid fa-scale-unbalanced"></i>
+                    </div>
+                    <h3>Nutrition Imbalance</h3>
+                </div>
+                <div class="problem-card animate-on-scroll fade-in" style="--delay: 0.4s">
+                    <div class="icon-box warning">
+                        <i class="fa-solid fa-user-doctor"></i>
+                    </div>
+                    <h3>Lack of Vet Access</h3>
+                </div>
+                <div class="problem-card animate-on-scroll fade-in" style="--delay: 0.5s">
+                    <div class="icon-box warning">
+                        <i class="fa-solid fa-biohazard"></i>
+                    </div>
+                    <h3>Disease Outbreaks</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. OUR SOLUTIONS -->
+    <section class="section solutions" id="solutions">
+        <div class="container">
+            <div class="section-header animate-on-scroll slide-up">
+                <h2>Comprehensive <span class="text-gradient">Solutions</span></h2>
+                <p>Our integrated approach tackles every aspect of modern dairy farming.</p>
+            </div>
+            <div class="solutions-grid">
+                <div class="solution-card glassmorphism animate-on-scroll slide-up" style="--delay: 0.1s">
+                    <div class="sol-icon">
+                        <i class="fa-solid fa-kit-medical"></i>
+                    </div>
+                    <h3>Veterinary Care</h3>
+                    <p>Preventive care, accurate disease diagnosis, and comprehensive herd health planning from expert veterinarians.</p>
+                    <a href="#" class="btn-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <div class="solution-card glassmorphism animate-on-scroll slide-up" style="--delay: 0.2s">
+                    <div class="sol-icon">
+                        <i class="fa-solid fa-wheat-awn"></i>
+                    </div>
+                    <h3>Feed & Nutrition</h3>
+                    <p>Science-backed feed solutions customized to improve milk yield, fat content, and overall cattle strength.</p>
+                    <a href="#" class="btn-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <div class="solution-card glassmorphism animate-on-scroll slide-up" style="--delay: 0.3s">
+                    <div class="sol-icon">
+                        <i class="fa-solid fa-mobile-screen"></i>
+                    </div>
+                    <h3>Technology Platform</h3>
+                    <p>Smart digital tools to monitor cattle health continuously, track history, and provide early warning alerts.</p>
+                    <a href="#" class="btn-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. FEED & NUTRITION SECTION -->
+    <section class="section nutrition parallax" id="nutrition">
+        <div class="parallax-bg"></div>
+        <div class="container nutrition-container relative">
+            <div class="nutrition-content animate-on-scroll slide-right">
+                <h2>Science-Based Nutrition for <span class="text-green">Better Milk Production</span></h2>
+                <p>Optimize your herd's performance with precision nutrition designed specifically for their biological needs.</p>
+                <ul class="feature-list">
+                    <li><i class="fa-solid fa-circle-check"></i> <strong>Balanced Feed Categories:</strong> Mineral mixtures, protein supplements, and energy boosters.</li>
+                    <li><i class="fa-solid fa-circle-check"></i> <strong>Nutrition Benefits:</strong> Improved immunity, better reproductive health, and reduction in metabolic diseases.</li>
+                    <li><i class="fa-solid fa-circle-check"></i> <strong>Growth Results:</strong> See visible improvements in calf growth rates and peak lactation curves.</li>
+                </ul>
+            </div>
+            <div class="nutrition-cards animate-on-scroll slide-left">
+                <div class="product-card">
+                    <div class="prod-badge">Best Seller</div>
+                    <img src="https://images.unsplash.com/photo-1587289569066-68b248a39151?auto=format&fit=crop&w=400&q=80" alt="MilkoBoost Supplement" class="product-img">
+                    <div class="product-info">
+                        <h4>MilkoBoost Pro</h4>
+                        <p>High-energy lactation supplement</p>
+                    </div>
+                </div>
+                <div class="product-card mt-2">
+                    <img src="https://images.unsplash.com/photo-1585640242131-419b67482de5?auto=format&fit=crop&w=400&q=80" alt="CalfGrow Formula" class="product-img">
+                    <div class="product-info">
+                        <h4>CalfGrow Formula</h4>
+                        <p>Early stage development mix</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. HOW DIGIVETCARE WORKS -->
+    <section class="section how-it-works bg-light">
+        <div class="container">
+            <div class="section-header center animate-on-scroll slide-up">
+                <h2>How <span class="text-green">DigiVetCare</span> Works</h2>
+                <p>Three simple steps to transform your dairy farm's productivity.</p>
+            </div>
+            <div class="steps-container">
+                <div class="step-item animate-on-scroll slide-up" style="--delay: 0.1s">
+                    <div class="step-number">1</div>
+                    <div class="step-icon"><i class="fa-solid fa-cow"></i></div>
+                    <h3>Register Your Cattle</h3>
+                    <p>Create digital profiles for your herd on our app to track their history and status.</p>
+                </div>
+                <div class="step-connector animate-on-scroll fade-in" style="--delay: 0.2s"></div>
+                <div class="step-item animate-on-scroll slide-up" style="--delay: 0.3s">
+                    <div class="step-number">2</div>
+                    <div class="step-icon"><i class="fa-solid fa-file-medical"></i></div>
+                    <h3>Get Vet & Nutrition Plan</h3>
+                    <p>Receive expert diagnosis and customized feeding regimens based on cattle data.</p>
+                </div>
+                <div class="step-connector animate-on-scroll fade-in" style="--delay: 0.4s"></div>
+                <div class="step-item animate-on-scroll slide-up" style="--delay: 0.5s">
+                    <div class="step-number">3</div>
+                    <div class="step-icon"><i class="fa-solid fa-arrow-up-right-dots"></i></div>
+                    <h3>Improve Productivity</h3>
+                    <p>Experience higher milk yields, better health, and increased profitability.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. SOLUTION PROGRAMS -->
+    <section class="section programs" id="programs">
+        <div class="container">
+            <div class="section-header center animate-on-scroll slide-up">
+                <h2>Our <span class="text-gradient">Subscription Programs</span></h2>
+                <p>Tailored membership plans to suit farms of all sizes.</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card animate-on-scroll slide-up" style="--delay: 0.1s">
+                    <div class="pricing-header">
+                        <h3>Starter Health Program</h3>
+                        <p>For small farmers</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fa-solid fa-check"></i> Basic Digital Health Records</li>
+                        <li><i class="fa-solid fa-check"></i> Standard Feed Recommendations</li>
+                        <li><i class="fa-solid fa-check"></i> 1 Monthly Vet Consultation</li>
+                        <li class="disabled"><i class="fa-solid fa-xmark"></i> Advanced Analytics</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline-primary block">Select Plan</a>
+                </div>
+                <div class="pricing-card popular animate-on-scroll slide-up" style="--delay: 0.2s">
+                    <div class="popular-badge">Most Popular</div>
+                    <div class="pricing-header">
+                        <h3>Milk Performance Program</h3>
+                        <p>For growing dairy businesses</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fa-solid fa-check"></i> Advanced Health Tracking</li>
+                        <li><i class="fa-solid fa-check"></i> Precision Nutrition formulation</li>
+                        <li><i class="fa-solid fa-check"></i> Weekly Vet Consultations</li>
+                        <li><i class="fa-solid fa-check"></i> Disease Alert System</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary block">Select Plan</a>
+                </div>
+                <div class="pricing-card animate-on-scroll slide-up" style="--delay: 0.3s">
+                    <div class="pricing-header">
+                        <h3>Smart Herd Program</h3>
+                        <p>For commercial farms</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fa-solid fa-check"></i> Complete IoT Integration</li>
+                        <li><i class="fa-solid fa-check"></i> Custom Feed Manufacturing</li>
+                        <li><i class="fa-solid fa-check"></i> 24/7 Priority Vet Access</li>
+                        <li><i class="fa-solid fa-check"></i> Full Farm Analytics & ROI</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline-primary block">Select Plan</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. FARMER SUCCESS STORIES -->
+    <section class="section testimonials bg-pattern">
+        <div class="container">
+            <div class="section-header center animate-on-scroll slide-up">
+                <h2>Farmer <span class="text-green">Success Stories</span></h2>
+                <p>Real results from farmers who switched to DigiVetCare.</p>
+            </div>
+            <div class="testimonial-carousel animate-on-scroll fade-in">
+                <div class="testimonial-track" id="testimonialTrack">
+                    <div class="testimonial-card glassmorphism">
+                        <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                        <p class="story">"Since using the DigiVetCare nutrition plan, my daily milk collection has gone from 120 liters to 155 liters. The vet access is a lifesaver."</p>
+                        <div class="farmer-info">
+                            <img src="https://images.unsplash.com/photo-1560410091-88846c4f9bc2?auto=format&fit=crop&w=100&q=80" alt="Farmer">
+                            <div class="farmer-details">
+                                <h4>Rajesh Kumar</h4>
+                                <span class="stat-highlight">+29% Milk Increase</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card glassmorphism">
+                        <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                        <p class="story">"The app alerted me about a potential mastitis outbreak before it spread. We isolated the cow and saved our entire month's yield."</p>
+                        <div class="farmer-info">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=80" alt="Farmer">
+                            <div class="farmer-details">
+                                <h4>Suresh Patil</h4>
+                                <span class="stat-highlight">Zero Outbreaks</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card glassmorphism">
+                        <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                        <p class="story">"Their Feed & Nutrition service helped my calves grow 20% faster compared to last year. Very professional and scientific approach."</p>
+                        <div class="farmer-info">
+                            <img src="https://images.unsplash.com/photo-1542384701-c0e46e0eda04?auto=format&fit=crop&w=100&q=80" alt="Farmer">
+                            <div class="farmer-details">
+                                <h4>Amit Singh</h4>
+                                <span class="stat-highlight">+20% Fast Growth</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-nav">
+                    <button id="prevBtn" class="nav-btn"><i class="fa-solid fa-chevron-left"></i></button>
+                    <button id="nextBtn" class="nav-btn"><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. TECHNOLOGY & APP -->
+    <section class="section tech" id="tech">
+        <div class="container tech-container">
+            <div class="tech-images animate-on-scroll slide-right">
+                <div class="phone-mockup">
+                    <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=300&q=80" alt="App Dashboard" class="app-screen">
+                    <div class="floating-alert success">
+                        <i class="fa-solid fa-check-circle"></i> Herd health optimal
+                    </div>
+                </div>
+            </div>
+            <div class="tech-content animate-on-scroll slide-left">
+                <h2>Smart <span class="text-gradient">Technology Platform</span></h2>
+                <p>Manage your entire dairy farm from the palm of your hand.</p>
+                <div class="tech-features">
+                    <div class="tech-feature-item">
+                        <div class="icon-m bg-blue-light"><i class="fa-solid fa-gauge-high"></i></div>
+                        <div>
+                            <h4>Mobile App Dashboard</h4>
+                            <p>Real-time overview of your farm's performance and herd health.</p>
+                        </div>
+                    </div>
+                    <div class="tech-feature-item">
+                        <div class="icon-m bg-red-light"><i class="fa-solid fa-bell"></i></div>
+                        <div>
+                            <h4>Instant Health Alerts</h4>
+                            <p>Get notified about missed vaccinations, dropping milk yields, or disease trends.</p>
+                        </div>
+                    </div>
+                    <div class="tech-feature-item">
+                        <div class="icon-m bg-green-light"><i class="fa-solid fa-clipboard-list"></i></div>
+                        <div>
+                            <h4>Smart Feed Recommendation</h4>
+                            <p>Algorithms that adjust feed mixes based on weather and lactation cycles.</p>
+                        </div>
+                    </div>
+                    <div class="tech-feature-item">
+                        <div class="icon-m bg-purple-light"><i class="fa-solid fa-headset"></i></div>
+                        <div>
+                            <h4>Seamless Vet Support</h4>
+                            <p>One-tap video consultations with specialized veterinarians.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. KNOWLEDGE HUB -->
+    <section class="section blog bg-light">
+        <div class="container">
+            <div class="section-header center animate-on-scroll slide-up">
+                <h2>Knowledge <span class="text-green">Hub</span></h2>
+                <p>Latest insights, guides, and tips for modern dairy farming.</p>
+            </div>
+            <div class="blog-grid">
+                <article class="blog-card animate-on-scroll slide-up" style="--delay: 0.1s">
+                    <div class="blog-img">
+                        <img src="https://images.unsplash.com/photo-1623946281744-ad8b79fbb682?auto=format&fit=crop&w=600&q=80" alt="Cattle Disease Prevention">
+                        <span class="blog-category">Health</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3><a href="#">Proactive Cattle Disease Prevention Strategies</a></h3>
+                        <p>Learn how to identify early signs of common diseases and implement simple prevention protocols.</p>
+                        <a href="#" class="read-more">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                <article class="blog-card animate-on-scroll slide-up" style="--delay: 0.2s">
+                    <div class="blog-img">
+                        <img src="https://images.unsplash.com/photo-1544485559-001dd1dc49de?auto=format&fit=crop&w=600&q=80" alt="Nutrition Tips">
+                        <span class="blog-category">Nutrition</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3><a href="#">Top 5 Nutrition Secrets for Higher Yield</a></h3>
+                        <p>A balanced diet is key. Discover the micro-nutrients your cattle might be missing entirely.</p>
+                        <a href="#" class="read-more">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                <article class="blog-card animate-on-scroll slide-up" style="--delay: 0.3s">
+                    <div class="blog-img">
+                        <img src="https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&fit=crop&w=600&q=80" alt="Farm Productivity">
+                        <span class="blog-category">Management</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3><a href="#">Ultimate Farm Productivity Guide 2024</a></h3>
+                        <p>Modernize your setup with these simple management techniques and schedule overhauls.</p>
+                        <a href="#" class="read-more">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. PARTNERS & DEALERS -->
+    <section class="section partners dark-section">
+        <div class="container partners-container">
+            <div class="partners-content animate-on-scroll slide-right">
+                <h2>Become a <span class="text-green">Partner</span></h2>
+                <p>Join hands with DigiVetCare and grow your business while helping local farmers improve their livelihood.</p>
+                <div class="benefits-grid">
+                    <div class="benefit-item">
+                        <div class="b-icon"><i class="fa-solid fa-truck-fast"></i></div>
+                        <div>
+                            <h4>Feed Distribution</h4>
+                            <p>High margins on our premium feed products.</p>
+                        </div>
+                    </div>
+                    <div class="benefit-item">
+                        <div class="b-icon"><i class="fa-solid fa-network-wired"></i></div>
+                        <div>
+                            <h4>Vet Network</h4>
+                            <p>Access our vast network of connected farms.</p>
+                        </div>
+                    </div>
+                    <div class="benefit-item">
+                        <div class="b-icon"><i class="fa-solid fa-handshake"></i></div>
+                        <div>
+                            <h4>FPO Collaboration</h4>
+                            <p>Special schemes for Farmer Producer Organizations.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="partners-form-container glassmorphism animate-on-scroll slide-left">
+                <h3>Partner Enquiry</h3>
+                <form class="enquiry-form" onsubmit="event.preventDefault();">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name or Company" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" placeholder="Phone Number" required>
+                    </div>
+                    <div class="form-group">
+                        <select required>
+                            <option value="">Select Partnership Type</option>
+                            <option value="dealer">Feed Dealer</option>
+                            <option value="vet">Veterinarian</option>
+                            <option value="fpo">FPO Representative</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Submit Enquiry</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 11. CONTACT SECTION -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header center animate-on-scroll slide-up">
+                <h2><span class="text-gradient">Contact</span> Us</h2>
+                <p>We are here to help you achieve the best for your dairy farm.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info animate-on-scroll slide-right">
+                    <div class="c-item">
+                        <div class="c-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div>
+                            <h4>Call Us</h4>
+                            <p>+1 234 567 8900</p>
+                            <a href="tel:+12345678900" class="btn btn-sm btn-outline mt-1">Call Now</a>
+                        </div>
+                    </div>
+                    <div class="c-item">
+                        <div class="c-icon"><i class="fa-brands fa-whatsapp"></i></div>
+                        <div>
+                            <h4>WhatsApp Support</h4>
+                            <p>Available 24/7 for urgent queries</p>
+                            <a href="#" class="btn btn-sm btn-green mt-1">Chat Now</a>
+                        </div>
+                    </div>
+                    <div class="c-item">
+                        <div class="c-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div>
+                            <h4>Service Locations</h4>
+                            <p>Currently operating in 15+ states across the country, providing direct farm visits and remote support.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper animate-on-scroll slide-left">
+                    <form class="contact-form" onsubmit="event.preventDefault();">
+                        <div class="form-row">
+                            <input type="text" placeholder="Your Name" required>
+                            <input type="tel" placeholder="Phone Number" required>
+                        </div>
+                        <input type="text" placeholder="Village / District" required>
+                        <textarea rows="4" placeholder="How can we help you?" required></textarea>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="#" class="floating-whatsapp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- 12. FOOTER -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-col brand-col">
+                <a href="#" class="logo text-white mb-2">
+                    <i class="fa-solid fa-leaf text-green"></i> DigiVet<span>Care</span>
+                </a>
+                <p>Bringing modern science, veterinary expertise, and smart technology directly to dairy farmers to maximize health and profitability.</p>
+                <div class="social-links mt-2">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#solutions">Solutions</a></li>
+                    <li><a href="#programs">Programs</a></li>
+                    <li><a href="#tech">Technology</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Refund Policy</a></li>
+                    <li><a href="#">Farmer Agreement</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Newsletter</h4>
+                <p>Subscribe to our newsletter for weekly farming tips.</p>
+                <form class="newsletter-form mt-1" onsubmit="event.preventDefault();">
+                    <input type="email" placeholder="Email Address" required>
+                    <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container center">
+                <p>&copy; 2024 DigiVetCare Platform. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
